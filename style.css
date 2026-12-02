@@ -1,0 +1,8 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; color: #222; }
+header, main, footer { padding: 1rem 2rem; }
+.notice { background: #fff3cd; padding: 0.5rem 1rem; margin: 0 0 1rem; }
+nav a { margin-right: 1rem; }
+form label { display: block; margin: 0.5rem 0; }
+input, textarea { display: block; width: 20rem; max-width: 100%; }
+.spacer { height: 120vh; }
+footer { border-top: 1px solid #ccc; }
